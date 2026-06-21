@@ -1,0 +1,20 @@
+{
+  "name": "solana-cost-sentinel-skill",
+  "version": "1.0.0",
+  "description": "Progressive AI skill for Solana transaction cost, fee, rent, and account-lock reviews.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node scripts/validate.mjs",
+    "validate": "node scripts/validate.mjs"
+  },
+  "keywords": [
+    "solana",
+    "ai-skill",
+    "agent",
+    "fees",
+    "compute-units",
+    "rent",
+    "priority-fees"
+  ]
+}
